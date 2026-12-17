@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>图2 总体总览（图A）</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:3200px; height:2400px; background:#f2f7fc; font-family:"Hiragino Sans GB","STHeiti",sans-serif; color:#1f3f66; }
+  .page { width:3200px; height:2400px; padding:30px 56px 18px 56px; display:flex; flex-direction:column; }
+  h1 { text-align:center; font-size:54px; font-weight:700; color:#1f3f66; letter-spacing:2px; }
+  .subtitle { text-align:center; font-size:26px; color:#4a6b8c; margin-top:8px; }
+  .subtitle .sep { color:#9db8cf; margin:0 16px; }
+
+  .band { display:flex; align-items:stretch; margin-top:12px; }
+  .band-label { flex:0 0 230px; background:#d8e6f3; border:1px solid #b7d0e6; border-radius:10px;
+    display:flex; flex-direction:column; align-items:center; justify-content:center; padding:8px 10px; }
+  .band-label .t { font-size:30px; font-weight:700; }
+  .band-label .s { font-size:23px; color:#4a6b8c; margin-top:4px; text-align:center; }
+  .band-body { flex:1; display:flex; gap:18px; padding-left:18px; }
+
+  .box { background:#ffffff; border:1.5px solid #8db4d6; border-radius:12px; padding:12px 18px; flex:1; }
+  .box .bt { font-size:30px; font-weight:700; text-align:center; }
+  .box .bsub { font-size:23px; color:#4a6b8c; text-align:center; margin-top:4px; }
+  .box .bl { font-size:24px; line-height:1.4; margin-top:8px; }
+  .box .bl div { margin:2px 0; }
+
+  .dsh { background:#eaf2fa; border:2px solid #5d8db8; border-radius:14px; padding:10px 14px; flex:1.25; display:flex; flex-direction:column; }
+  .dsh .dt { font-size:30px; font-weight:700; text-align:center; }
+  .dsh .dsub { font-size:23px; color:#4a6b8c; text-align:center; margin-top:4px; }
+  .dsh .sub { display:flex; gap:14px; margin-top:8px; flex:1; }
+  .dsh .sub .box { background:#ffffff; }
+
+  .support { margin-top:10px; background:#e6eef6; border:1px solid #b7d0e6; border-radius:10px;
+    text-align:center; font-size:24px; padding:10px 22px; color:#35587a; }
+
+  .ext { margin-top:10px; border:2px dashed #8db4d6; border-radius:12px; background:#f7fbff;
+    text-align:center; font-size:25px; padding:12px 24px; color:#35587a; }
+
+  .govern { margin-top:10px; background:#eef3f8; border:1px solid #b7d0e6; border-radius:10px;
+    text-align:center; font-size:24px; padding:10px 22px; color:#35587a; }
+
+  .legend { margin-top:10px; display:flex; align-items:center; gap:40px; font-size:24px; }
+  .legend .item { display:flex; align-items:center; gap:12px; }
+  .notes { margin-top:8px; font-size:22px; color:#35587a; line-height:1.4; }
+  .notes div { margin:3px 0; }
+
+  .arrow-row { display:flex; justify-content:center; align-items:center; gap:18px; margin-top:6px; }
+  .arrow-row.split { justify-content:space-around; }
+  .arrow-row svg { display:block; }
+  .arrow-row .lab { font-size:23px; color:#4a6b8c; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1>编组智原生中台 · 总体总览</h1>
+  <div class="subtitle">SL3 只留拥有权威业务状态的模块：DSH Agent · FlowCore · 服务治理控制面；本体以 MCP 归 SL4<span class="sep">｜</span>架构示意</div>
+
+  <!-- 人 -->
+  <div class="band">
+    <div class="band-body" style="padding-left:0;">
+      <div class="box"><div class="bt">组织成员</div></div>
+      <div class="box"><div class="bt">负责人 / 审批人</div></div>
+      <div class="box"><div class="bt">管理人员</div></div>
+    </div>
+  </div>
+
+  <div class="arrow-row">
+    <svg width="34" height="30" viewBox="0 0 40 34"><line x1="20" y1="2" x2="20" y2="24" stroke="#2b5a8a" stroke-width="4"/><polygon points="20,32 11,21 29,21" fill="#2b5a8a"/></svg>
+  </div>
+
+  <!-- SL1 -->
+  <div class="band">
+    <div class="band-label"><div class="t">SL1</div><div class="s">交互入口层</div></div>
+    <div class="band-body">
+      <div class="box">
+        <div class="bt">令通</div>
+        <div class="bl"><div>Element / 桌面壳</div><div>私聊群聊 · 通知 · 审批卡片 · 文件传递</div></div>
+      </div>
+      <div class="box">
+        <div class="bt">运维管理中心</div>
+        <div class="bl"><div>组织权限运维（含人类岗位目录）· 智能体装配 · 审批单管理</div><div>服务治理控制面的人机入口</div></div>
+      </div>
+      <div class="box">
+        <div class="bt">其他渠道</div>
+        <div class="bl"><div>开放 API · 第三方入口</div><div>A2A 为三期版图</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="arrow-row">
+    <svg width="34" height="30" viewBox="0 0 40 34"><line x1="20" y1="2" x2="20" y2="24" stroke="#2b5a8a" stroke-width="4"/><polygon points="20,32 11,21 29,21" fill="#2b5a8a"/></svg>
+    <span class="lab">消息 / 操作</span>
+  </div>
+
+  <!-- SL2 -->
+  <div class="band">
+    <div class="band-label"><div class="t">SL2</div><div class="s">接入与网关层</div></div>
+    <div class="band-body">
+      <div class="box">
+        <div class="bt">统一命令面</div>
+        <div class="bl"><div>中台北向唯一入口：命令 · 查询 · 装配与策略下发</div><div>只读查询八项：主体解析 · 组织树与管家 · 人类岗位在任人 · 流程定义 · 流程实例状态 · 我发起或参与的流程 · 待办任务 · 授权记录（不写状态，写查询审计）</div><div>路由至 DSH Agent · FlowCore · 服务治理控制面</div></div>
+      </div>
+      <div class="box">
+        <div class="bt">聊天网关</div>
+        <div class="bl"><div>im-bridge · Room Sense</div><div>身份解析 · 会话 / 房间路由 · 消息审计</div><div>加密房间入站先交消息会话模块解密</div></div>
+      </div>
+      <div class="box">
+        <div class="bt">消息会话模块</div>
+        <div class="bl"><div>加密房间收发与加解密</div><div>独占机器人账号连接与密钥库</div><div>密钥库落 PostgreSQL（独占读写；首期库内不加密）</div></div>
+      </div>
+      <div class="box">
+        <div class="bt">im-mcp 服务壳</div>
+        <div class="bl"><div>智能体访问对内消息通道的唯一出口</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="arrow-row split">
+    <div style="display:flex;align-items:center;gap:18px;">
+      <svg width="34" height="30" viewBox="0 0 40 34"><line x1="20" y1="2" x2="20" y2="24" stroke="#2b5a8a" stroke-width="4"/><polygon points="20,32 11,21 29,21" fill="#2b5a8a"/></svg>
+      <span class="lab">命令 / 调用</span>
+    </div>
+    <div style="display:flex;align-items:center;gap:18px;">
+      <svg width="34" height="30" viewBox="0 0 40 34" style="transform:rotate(180deg)"><line x1="20" y1="2" x2="20" y2="24" stroke="#7d9cbb" stroke-width="3.5" stroke-dasharray="8 7"/><polygon points="20,32 11,21 29,21" fill="#7d9cbb"/></svg>
+      <span class="lab">事件 / 通知（结果 · 回执 · 待审批）</span>
+    </div>
+  </div>
+
+  <!-- SL3 -->
+  <div class="band">
+    <div class="band-label"><div class="t">SL3</div><div class="s">核心服务层</div><div class="s">拥有权威业务状态者入层</div></div>
+    <div class="band-body">
+      <div class="dsh">
+        <div class="dt">DSH Agent（AaaS 平台模块）</div>
+        <div class="dsub">ServiceCore + AgentCore；对外只暴露统一契约</div>
+        <div class="sub">
+          <div class="box">
+            <div class="bt">ServiceCore · 组织服务面</div>
+            <div class="bl"><div>服务接入与契约 · 组织与主体（含人类岗位目录 · principal 与账号绑定）</div><div>业务任务 facade · 运行适配</div><div>③ 引用 FlowCore 实例，不自带状态机</div><div>内部见图B</div></div>
+          </div>
+          <div class="box">
+            <div class="bt">AgentCore · 运行时面</div>
+            <div class="bl"><div>平台编排 · 引擎运行时 · 执行器</div><div>会话隔离 · 引擎无状态 · 事件流唯一真相</div><div>内部见图B</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="box">
+        <div class="bt">FlowCore（业务流程引擎）</div>
+        <div class="bl"><div>定位：指导智能体干活，不围绕审批设计（审批只是人工节点一类）</div><div>流程定义 / 实例 / 状态机；定时器 · 补偿 · 定义版本化</div><div>实例状态：进行中 · 挂起 · 已办结 · 已取消或撤销</div><div>审批人解析（人类岗位目录）· 跨组织审批派对方管家送签</div><div>流程状态唯一写者 · 审批记录 / 代签证据 / 实例授权凭证</div><div>智能体节点 → DSH Agent ①/④</div><div>人工节点 → 统一命令面 → 令通 / 运维管理中心</div><div>系统节点 → SL4 工具网关</div><div>与 DSH Agent 并列，不在其内</div></div>
+      </div>
+      <div class="box">
+        <div class="bt">服务治理控制面</div>
+        <div class="bl"><div>策略：配额 · 有效期 · 停用隔离规则</div><div>版本准入与审批（上岗 · 发布 · 续期）</div><div>调用关系与影响面视图（投影，非权威状态）</div><div>审计关联查询</div><div>运维管理中心＝其人机入口</div><div>两核共用，非运行时组件</div><div>区别于横向治理</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="support">中台公共支撑：服务注册发现 · 统一认证 · 配置管理 · 事件总线规约（只传事实，不作命令入口）· 审计服务 · 监控</div>
+
+  <!-- SL4 -->
+  <div class="band">
+    <div class="band-label"><div class="t">SL4</div><div class="s">能力与工具层</div></div>
+    <div class="band-body">
+      <div class="box">
+        <div class="bt">插件与 MCP 工具网关</div>
+        <div class="bl"><div>注册 · 白名单 · 参数校验 · 动作审计</div></div>
+      </div>
+      <div class="box">
+        <div class="bt">领域能力插件</div>
+        <div class="bl"><div>通知 · 日程会议 · 审批 · 数据查询 · 文件</div></div>
+      </div>
+      <div class="box">
+        <div class="bt">本体与知识 MCP 服务</div>
+        <div class="bl"><div>组织语义 · 业务对象 · 规则</div><div>四库：知识库 · 记忆库 · 规则库 · 参数库（四个组件）</div><div>流程定义 / 实例状态只读接入（不作判断依据）</div><div>只读白名单 · 按组织隔离；本体不保存数据</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ext">外部业务系统（中台边界之外）：消息 · 日程 · 原生审批 · 业务数据 · 企业系统；只经受控对接，不重建</div>
+
+  <!-- SL5 -->
+  <div class="band">
+    <div class="band-label"><div class="t">SL5</div><div class="s">共享资源层</div></div>
+    <div class="band-body">
+      <div class="box">
+        <div class="bt">模型资源</div>
+        <div class="bl"><div>外部模型端点 · 模型路由</div></div>
+      </div>
+      <div class="box">
+        <div class="bt">数据资源</div>
+        <div class="bl"><div>PostgreSQL（单实例、按写者分库）· MongoDB</div><div>MinIO / Gitea</div></div>
+      </div>
+      <div class="box">
+        <div class="bt">中间件</div>
+        <div class="bl"><div>NATS JetStream · Matrix / Synapse</div></div>
+      </div>
+      <div class="box">
+        <div class="bt">运行环境</div>
+        <div class="bl"><div>K3s · 容器 · 对象存储</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="govern">横向治理（贯穿 SL1～SL5）：平台级安全（密钥与算法管理 · 租户隔离）· 审计留存与防篡改 · 监控告警 · 备份与高可用 · 离线交付 · 国产化适配 · 评估与测试验收纪律</div>
+
+  <div class="legend">
+    <div class="item">
+      <svg width="46" height="26" viewBox="0 0 46 26"><line x1="2" y1="13" x2="34" y2="13" stroke="#2b5a8a" stroke-width="4"/><polygon points="44,13 33,6 33,20" fill="#2b5a8a"/></svg>
+      实线：命令 / 调用
+    </div>
+    <div class="item">
+      <svg width="46" height="26" viewBox="0 0 46 26"><line x1="2" y1="13" x2="34" y2="13" stroke="#7d9cbb" stroke-width="3.5" stroke-dasharray="8 7"/><polygon points="44,13 33,6 33,20" fill="#7d9cbb"/></svg>
+      虚线：事件 / 通知
+    </div>
+    <div class="item">状态三写者：FlowCore 流程实例（唯一写）· ServiceCore ③ 组织视图（投影）· AgentCore 会话（事件流可重放）</div>
+  </div>
+
+  <div class="notes">
+    <div>FlowCore 三节点派发：智能体节点 → DSH Agent ①/④；人工节点 → 统一命令面 → 令通 / 运维管理中心；系统节点 → SL4 工具网关</div>
+    <div>本体与知识 MCP 服务由中台自部署、归 SL4；外部业务系统在中台边界之外，只经受控对接；SL3 只留拥有权威业务状态者（DSH Agent / FlowCore / 服务治理控制面）</div>
+    <div>人类岗位目录权威在 ServiceCore ②，审批人解析经统一命令面查询、不经本体与知识 MCP；流程实例状态闭集与唯一写者为 FlowCore；PostgreSQL 按写者分库（ZT-8-24）</div>
+  </div>
+
+</div>
+</body>
+</html>

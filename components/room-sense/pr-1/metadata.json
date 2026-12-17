@@ -1,0 +1,37 @@
+{
+ "number": 1,
+ "title": "合并V1版本的功能，同时完善文件和代码传输能力，重新进行设计",
+ "state": "open",
+ "head": {
+  "repo": "zhenchua/dsh-room-sense",
+  "ref": "docs/room-sense-v1.5",
+  "sha": "59e932428b211912e25134f71e5a823c10781546",
+  "user": "zhenchua"
+ },
+ "base": {
+  "repo": "BuleFACE/dsh-room-sense",
+  "ref": "main",
+  "sha": "2824acfec8b9d8730112da484336fdb0667210ce"
+ },
+ "additions": 27984,
+ "deletions": 0,
+ "changed_files": 167,
+ "mergeable": true,
+ "merged_at": null,
+ "diff_url": "https://github.com/BuleFACE/dsh-room-sense/pull/1.diff",
+ "html_url": "https://github.com/BuleFACE/dsh-room-sense/pull/1",
+ "commits": [
+  {
+   "sha": "0cd84aa1a884462e27d2c4451b23a98dc81c7f26",
+   "date": "2026-12-09T02:31:30Z",
+   "message": "合并V1版本的功能，同时完善文件和代码传输能力，重新进行设计"
+  },
+  {
+   "sha": "59e932428b211912e25134f71e5a823c10781546",
+   "date": "2026-12-10T06:07:21Z",
+   "message": "与智能体、令通对接初版"
+  }
+ ],
+ "issue_comments": 0,
+ "note": "diff 经 REST v3.diff 返回 406 too_large（>20000 行），正文未获取；文件清单见 pull-1-files-p1/p2.json。PR 未合并、未关闭。"
+}

@@ -4,4 +4,4 @@
 
 | 目录 | 内容 | 来源 | 迁出日期 |
 |---|---|---|---|
-| `batch-scripts/` | B30/B31/B36 批次脚本 | `dsh-platform/scripts/{b30,b31,b36}`（随 S4 迁出） | 2026-12-17 |
+| `batch-scripts/` | B30/B31/B36 批次脚本与 desktop 启动脚本（17 个文件，sha256 见 `batch-scripts/MANIFEST.md`） | `dsh-platform@795c0dd` 的 `scripts/{b30,b31,b36,desktop}`（随 S4 迁出） | 2026-12-17 |

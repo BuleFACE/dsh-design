@@ -12,12 +12,14 @@ DSH Agent（AgentCore 运行时面 + ServiceCore 组织服务面）及编组智�
 | `design/` | 设计基线（系统级分层、命名、归属、边界与不变量） | [编组智原生中台设计基线 v3.13](design/编组智原生中台设计基线-v3.13.md)（草案） |
 | `contracts/` | 契约冻结登记表；`drafts/` 为条款草稿 | [契约冻结登记表](contracts/契约冻结登记表.md)、[条款草稿总览 G-28～G-40](contracts/drafts/条款草稿总览-G-28～G-40.md) |
 | `decisions/` | 架构决策记录 | [决策包 D-87 起](decisions/决策包-D-87起.md)、[基线修订包 00 修订总纲](decisions/基线修订包-00-修订总纲-v0.1.md) |
-| `components/` | 组件规格（对外边界与契约） | [room-sense](components/room-sense/) |
+| `components/` | 组件规格（对外边界与契约） | [room-sense](components/room-sense/)（含外部 PR #1 文件清单快照） |
+| `diagrams/` | 架构图（对齐基线 v3.13）：三张图的 html 源与 png 成图、术语矫正对照表、v3.5→v3.13 差异清单 | [diagrams/README.md](diagrams/README.md) |
 | `worklist/` | 落地工作清单（issue 拆单依据） | [im-mcp 与 FlowCore 落地工作清单 v0.1](worklist/im-mcp与FlowCore落地工作清单-v0.1.md) |
 | `research/` | 勘测记录、研究与设计报告、代码事实复核 | [五仓勘测记录](research/五仓勘测记录.md)、[研究与设计报告-流程状态与挂起、principal映射与查询接口、本体组织隔离](research/研究与设计报告-流程状态与挂起、principal映射与查询接口、本体组织隔离.md) |
 | `reviews/` | 评审报告与评审底稿（时点证据，入仓后不改写） | [评审发现清单-一致性与合理性](reviews/评审发现清单-一致性与合理性.md) 等共 11 份 |
 | `process/` | 流程规范与提示词 | [process/README.md](process/README.md)、`process/prompts/` |
 | `plan/` | 作战计划与盘点表 | [仓库整理作战计划](plan/仓库整理作战计划-v0.1.md)、[S0 盘点表](plan/S0-盘点表.md) |
+| `archive/` | 从代码仓移出的只读存档 | [archive/README.md](archive/README.md) |
 | `archive/` | 从代码仓移出的只读存档 | [archive/README.md](archive/README.md) |
 
 ## 仓库地图
