@@ -5,42 +5,56 @@
 <title>图1 组织版总览</title>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
-  body { width:3200px; height:2400px; background:#f2f7fc; font-family:"Hiragino Sans GB","STHeiti",sans-serif; color:#1f3f66; }
-  .page { width:3200px; height:2400px; padding:52px 64px 36px 64px; display:flex; flex-direction:column; }
-  h1 { text-align:center; font-size:60px; font-weight:700; color:#1f3f66; letter-spacing:2px; }
-  .subtitle { text-align:center; font-size:30px; color:#4a6b8c; margin-top:12px; }
+  body { width:3200px; height:3000px; background:#f2f7fc; font-family:"Hiragino Sans GB","STHeiti",sans-serif; color:#1f3f66; }
+  .page { width:3200px; height:3000px; padding:60px 64px 40px 64px; display:flex; flex-direction:column; }
+  h1 { text-align:center; font-size:66px; font-weight:700; color:#1f3f66; letter-spacing:2px; }
+  .subtitle { text-align:center; font-size:33px; color:#4a6b8c; margin-top:16px; }
   .subtitle .sep { color:#9db8cf; margin:0 18px; }
 
-  .band { display:flex; align-items:stretch; margin-top:26px; }
+  .band { display:flex; align-items:stretch; margin-top:32px; }
   .band-label { flex:0 0 250px; background:#d8e6f3; border:1px solid #b7d0e6; border-radius:10px;
     display:flex; flex-direction:column; align-items:center; justify-content:center; padding:14px 10px; }
-  .band-label .t { font-size:35px; font-weight:700; }
-  .band-label .s { font-size:26px; color:#4a6b8c; margin-top:6px; text-align:center; }
-  .band-body { flex:1; display:flex; gap:22px; padding-left:22px; }
+  .band-label .t { font-size:37px; font-weight:700; }
+  .band-label .s { font-size:27px; color:#4a6b8c; margin-top:6px; text-align:center; }
+  .band-body { flex:1; display:flex; gap:24px; padding-left:24px; }
 
-  .box { background:#ffffff; border:1.5px solid #8db4d6; border-radius:12px; padding:20px 24px; flex:1; }
-  .box .bt { font-size:35px; font-weight:700; text-align:center; }
-  .box .bsub { font-size:28px; color:#4a6b8c; text-align:center; margin-top:5px; }
-  .box .bl { font-size:27px; line-height:1.55; margin-top:12px; }
-  .box .bl div { margin:3px 0; }
+  .box { background:#ffffff; border:1.5px solid #8db4d6; border-radius:12px; padding:22px 26px; flex:1; }
+  .box .bt { font-size:37px; font-weight:700; text-align:center; }
+  .box .bsub { font-size:28px; color:#4a6b8c; text-align:center; margin-top:6px; }
+  .box .bl { font-size:28px; line-height:1.6; margin-top:14px; }
+  .box .bl div { margin:4px 0; }
 
-  .agent-box { background:#eaf2fa; border:2px solid #5d8db8; border-radius:14px; padding:18px 22px; flex:1.4; }
-  .agent-box .at { font-size:33px; font-weight:700; text-align:center; }
-  .agent-inner { display:flex; gap:18px; margin-top:12px; }
-  .agent-inner .box { flex:1; padding:14px 16px; }
-  .agent-inner .bt { font-size:30px; }
-  .agent-inner .bl { font-size:25px; }
+  .stack { display:flex; flex-direction:column; gap:20px; flex:1; }
+  .stack .box { flex:1; }
 
-  .arrow-down { display:flex; justify-content:center; margin-top:14px; }
+  .agent-box { background:#eaf2fa; border:2px solid #5d8db8; border-radius:14px; padding:20px 22px; flex:1.4; }
+  .agent-box .at { font-size:37px; font-weight:700; text-align:center; }
+  .agent-inner { display:flex; gap:18px; margin-top:14px; }
+  .agent-inner .box { flex:1; padding:16px 18px; }
+  .agent-inner .bt { font-size:33px; }
+  .agent-inner .bl { font-size:27px; }
+
+  .arrow-down { display:flex; justify-content:center; margin-top:16px; }
   .arrow-down svg { display:block; }
 
-  .ext { margin-top:22px; border:2px dashed #8db4d6; border-radius:12px; background:#f7fbff;
-    text-align:center; font-size:29px; padding:18px 28px; color:#35587a; }
+  .arrow-right { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px;
+    font-size:26px; color:#35587a; flex:0 0 190px; text-align:center; line-height:1.3; }
+  .arrow-right svg { display:block; }
+  .arrow-right.dashed svg line { stroke:#7d9cbb; stroke-dasharray:9 8; }
 
-  .legend { margin-top:20px; display:flex; align-items:center; gap:40px; font-size:28px; }
+  .lib-grid { flex:2.1; display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .lib-grid .box { padding:16px 20px; }
+  .lib-grid .bt { font-size:32px; }
+  .lib-grid .bl { font-size:25px; margin-top:8px; line-height:1.45; }
+  .lib-caption { grid-column:1 / -1; font-size:24px; color:#35587a; text-align:center; line-height:1.4; align-self:end; }
+
+  .ext { margin-top:24px; border:2px dashed #8db4d6; border-radius:12px; background:#f7fbff;
+    text-align:center; font-size:30px; padding:18px 28px; color:#35587a; }
+
+  .legend { margin-top:22px; display:flex; align-items:center; gap:40px; font-size:29px; }
   .legend .item { display:flex; align-items:center; gap:12px; }
-  .notes { margin-top:14px; font-size:26px; color:#35587a; line-height:1.55; }
-  .notes div { margin:3px 0; }
+  .notes { margin-top:16px; font-size:27px; color:#35587a; line-height:1.55; }
+  .notes div { margin:4px 0; }
 </style>
 </head>
 <body>
@@ -150,17 +164,30 @@
   <div class="band">
     <div class="band-label"><div class="t">SL4</div><div class="s">能力与工具层</div></div>
     <div class="band-body">
-      <div class="box">
-        <div class="bt">插件与 MCP 工具网关</div>
-        <div class="bl"><div>对外发文关口：白名单 · 参数校验 · 动作审计</div></div>
+      <div class="stack">
+        <div class="box">
+          <div class="bt">插件与 MCP 工具网关</div>
+          <div class="bl"><div>对外发文关口：白名单 · 参数校验 · 动作审计</div></div>
+        </div>
+        <div class="box">
+          <div class="bt">领域能力插件</div>
+          <div class="bl"><div>通知 · 日程会议 · 审批 · 数据查询 · 文件</div></div>
+        </div>
       </div>
-      <div class="box">
-        <div class="bt">领域能力插件</div>
-        <div class="bl"><div>通知 · 日程会议 · 审批 · 数据查询 · 文件</div></div>
-      </div>
-      <div class="box">
+      <div class="box" style="flex:1.1;">
         <div class="bt">本体与知识 MCP 服务</div>
-        <div class="bl"><div>组织 · 岗位 · 规则 · 流程定义 / 实例状态的只读查询</div><div>四库：知识库 · 记忆库 · 规则库 · 参数库（四个组件）· 按组织隔离</div></div>
+        <div class="bl"><div>组织 · 岗位 · 规则 · 流程定义 / 实例状态的只读查询</div><div>只读接入四库与各权威库，不保存数据</div><div>按组织隔离</div></div>
+      </div>
+      <div class="arrow-right dashed">
+        <svg width="150" height="26" viewBox="0 0 150 26"><line x1="4" y1="13" x2="126" y2="13" stroke="#7d9cbb" stroke-width="3.5" stroke-dasharray="9 8"/><polygon points="146,13 126,5 126,21" fill="#7d9cbb"/></svg>
+        <span>只读接入<br>（知识库 · 规则库 · 参数库）</span>
+      </div>
+      <div class="lib-grid">
+        <div class="box"><div class="bt">知识库</div><div class="bl">组织级知识；按组织隔离可见</div></div>
+        <div class="box"><div class="bt">规则库</div><div class="bl">业务规则</div></div>
+        <div class="box"><div class="bt">参数库</div><div class="bl">业务参数与全局参数</div></div>
+        <div class="box"><div class="bt">记忆库</div><div class="bl">观察印象与工作习惯；经四库网关读写，不纳入本体</div></div>
+        <div class="lib-caption">四库为四个独立组件，数据存放在 SL5 PostgreSQL（写者：四库网关）</div>
       </div>
     </div>
   </div>
@@ -198,6 +225,10 @@
     <div class="item">
       <svg width="46" height="26" viewBox="0 0 46 26"><rect x="3" y="4" width="40" height="18" fill="none" stroke="#7d9cbb" stroke-width="2.5" stroke-dasharray="7 6"/></svg>
       虚线框：中台边界之外
+    </div>
+    <div class="item">
+      <svg width="46" height="26" viewBox="0 0 46 26"><line x1="2" y1="13" x2="34" y2="13" stroke="#7d9cbb" stroke-width="3.5" stroke-dasharray="8 7"/><polygon points="44,13 33,6 33,20" fill="#7d9cbb"/></svg>
+      虚线箭头：只读接入
     </div>
     <div class="item">人只做决策与审批，传递 · 登记 · 催办 · 汇总由平台完成</div>
   </div>

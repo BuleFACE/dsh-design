@@ -5,58 +5,69 @@
 <title>图3 DSH Agent 内部展开（图B）</title>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
-  body { width:3200px; height:2400px; background:#f2f7fc; font-family:"Hiragino Sans GB","STHeiti",sans-serif; color:#1f3f66; }
-  .page { width:3200px; height:2400px; padding:26px 56px 14px 56px; display:flex; flex-direction:column; }
-  h1 { text-align:center; font-size:52px; font-weight:700; color:#1f3f66; letter-spacing:2px; }
-  .subtitle { text-align:center; font-size:25px; color:#4a6b8c; margin-top:6px; }
+  body { width:3200px; height:3200px; background:#f2f7fc; font-family:"Hiragino Sans GB","STHeiti",sans-serif; color:#1f3f66; }
+  .page { width:3200px; height:3200px; padding:44px 56px 24px 56px; display:flex; flex-direction:column; }
+  h1 { text-align:center; font-size:60px; font-weight:700; color:#1f3f66; letter-spacing:2px; }
+  .subtitle { text-align:center; font-size:29px; color:#4a6b8c; margin-top:10px; }
   .subtitle .sep { color:#9db8cf; margin:0 16px; }
 
-  .top-banner { margin-top:6px; background:#1f3f66; color:#ffffff; border-radius:12px; padding:8px 28px; text-align:center; }
-  .top-banner .bt { font-size:31px; font-weight:700; }
-  .top-banner .bs { font-size:23px; margin-top:2px; color:#d6e4f2; }
+  .top-banner { margin-top:12px; background:#1f3f66; color:#ffffff; border-radius:12px; padding:14px 28px; text-align:center; }
+  .top-banner .bt { font-size:34px; font-weight:700; }
+  .top-banner .bs { font-size:26px; margin-top:4px; color:#d6e4f2; }
 
-  .grid { display:grid; grid-template-columns:2.15fr 200px 1fr; gap:6px 12px; margin-top:6px; flex:1; }
+  .grid { display:grid; grid-template-columns:2.15fr 200px 1fr; gap:10px 14px; margin-top:12px; }
 
-  .core-head { background:#3d6a99; color:#fff; border-radius:10px; padding:6px 22px; }
-  .core-head .t { font-size:28px; font-weight:700; }
-  .core-head .s { font-size:21px; color:#d6e4f2; margin-top:2px; }
+  .core-head { background:#3d6a99; color:#fff; border-radius:10px; padding:10px 22px; }
+  .core-head .t { font-size:31px; font-weight:700; }
+  .core-head .s { font-size:24px; color:#d6e4f2; margin-top:3px; }
   .head-span { grid-column:1 / -1; }
 
-  .box { background:#ffffff; border:1.5px solid #8db4d6; border-radius:12px; padding:7px 18px; }
-  .box .bt { font-size:27px; font-weight:700; }
-  .box .bl { font-size:22px; line-height:1.3; margin-top:3px; }
-  .box .bl div { margin:2px 0; }
+  .box { background:#ffffff; border:1.5px solid #8db4d6; border-radius:12px; padding:12px 22px; }
+  .box .bt { font-size:30px; font-weight:700; }
+  .box .bl { font-size:25px; line-height:1.4; margin-top:6px; }
+  .box .bl div { margin:3px 0; }
 
-  .arrow-cell { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; }
-  .arrow-line { display:flex; flex-direction:column; align-items:center; gap:3px; font-size:20px; color:#35587a; text-align:center; line-height:1.2; }
+  .arrow-cell { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; }
+  .arrow-line { display:flex; flex-direction:column; align-items:center; gap:5px; font-size:22px; color:#35587a; text-align:center; line-height:1.25; }
   .arrow-line svg { display:block; }
   .arrow-line.dashed svg line { stroke:#7d9cbb; stroke-dasharray:7 6; }
 
-  .support { background:#e6eef6; border:1px solid #b7d0e6; border-radius:10px; text-align:center; font-size:23px; padding:6px 24px; color:#35587a; }
+  .neigh-stack { display:flex; flex-direction:column; gap:8px; }
+  .neigh-stack > .box { flex:0 0 auto; }
+  .arrow-down-line { display:flex; flex-direction:column; align-items:center; gap:2px; font-size:21px; color:#35587a; }
+  .arrow-down-line.dashed svg line { stroke:#7d9cbb; stroke-dasharray:7 6; }
+  .lib-head { font-size:23px; font-weight:700; color:#1f3f66; text-align:center; }
+  .lib-grid { display:grid; grid-template-columns:1fr 1fr; gap:8px; flex:1; }
+  .lib-grid .box { padding:8px 16px; }
+  .lib-grid .bt { font-size:25px; }
+  .lib-grid .bl { font-size:21px; margin-top:3px; line-height:1.3; }
+  .lib-caption { font-size:20px; color:#35587a; text-align:center; line-height:1.3; }
 
-  .sl5-head { background:#d8e6f3; border:1px solid #b7d0e6; border-radius:10px; padding:5px 22px; font-size:25px; font-weight:700; text-align:center; }
-  .sl5-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; }
-  .sl5-grid .box { padding:7px 16px; }
-  .sl5-grid .bt { font-size:24px; }
-  .sl5-grid .bl { font-size:20px; margin-top:3px; }
+  .support { background:#e6eef6; border:1px solid #b7d0e6; border-radius:10px; text-align:center; font-size:26px; padding:10px 24px; color:#35587a; }
 
-  .disc { background:#f7fbff; border:1.5px solid #8db4d6; border-radius:12px; padding:8px 20px; }
-  .disc .dt { font-size:25px; font-weight:700; margin-bottom:3px; }
-  .disc ul { list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:3px 26px; }
-  .disc li { font-size:20px; line-height:1.3; padding-left:16px; position:relative; }
+  .sl5-head { background:#d8e6f3; border:1px solid #b7d0e6; border-radius:10px; padding:9px 22px; font-size:28px; font-weight:700; text-align:center; }
+  .sl5-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .sl5-grid .box { padding:10px 18px; }
+  .sl5-grid .bt { font-size:27px; }
+  .sl5-grid .bl { font-size:23px; margin-top:5px; }
+
+  .disc { background:#f7fbff; border:1.5px solid #8db4d6; border-radius:12px; padding:12px 22px; }
+  .disc .dt { font-size:28px; font-weight:700; margin-bottom:6px; }
+  .disc ul { list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:5px 28px; }
+  .disc li { font-size:24px; line-height:1.4; padding-left:18px; position:relative; }
   .disc li::before { content:"·"; position:absolute; left:2px; color:#2b5a8a; font-weight:700; }
 
-  .legend { margin-top:5px; display:flex; align-items:center; gap:40px; font-size:23px; }
+  .legend { margin-top:10px; display:flex; align-items:center; gap:40px; font-size:26px; }
   .legend .item { display:flex; align-items:center; gap:12px; }
-  .notes { margin-top:3px; font-size:21px; color:#35587a; line-height:1.28; }
-  .notes div { margin:2px 0; }
+  .notes { margin-top:8px; font-size:24px; color:#35587a; line-height:1.4; }
+  .notes div { margin:3px 0; }
 </style>
 </head>
 <body>
 <div class="page">
 
   <h1>DSH Agent · 内部展开</h1>
-  <div class="subtitle">ServiceCore 组织服务面 · AgentCore 运行时面；FlowCore / 本体与知识 MCP 服务 / 工具网关为模块外契约邻居<span class="sep">｜</span>架构示意</div>
+  <div class="subtitle">ServiceCore 组织服务面 · AgentCore 运行时面；FlowCore / 本体与知识 MCP 服务 / 四库 / 工具网关为模块外契约邻居<span class="sep">｜</span>架构示意</div>
 
   <div class="top-banner">
     <div class="bt">DSH Agent（AaaS 平台模块）</div>
@@ -73,20 +84,20 @@
     <!-- ① ↔ 统一命令面 -->
     <div class="box">
       <div class="bt">① 服务接入与契约</div>
-      <div class="bl"><div>统一北向契约：命令 / 查询 / 应答 · 幂等键 · 调用方鉴权（统一命令面路由至此）</div><div>只读查询八项：主体解析 · 组织树与管家 · 人类岗位在任人 · 流程定义 · 流程实例状态 · 我发起或参与的流程 · 待办任务 · 授权记录（不写状态，写查询审计）</div></div>
+      <div class="bl"><div>对外统一契约：命令 / 查询 / 应答 · 幂等键 · 调用方鉴权</div><div>只读查询八项：主体解析 · 组织树与管家 · 人类岗位在任人 · 流程定义 · 流程实例状态 · 我发起或参与的流程 · 待办任务 · 授权记录（不写状态，写查询审计）</div></div>
     </div>
     <div class="arrow-cell">
       <div class="arrow-line">
         <svg width="54" height="24" viewBox="0 0 54 24"><line x1="52" y1="12" x2="14" y2="12" stroke="#2b5a8a" stroke-width="3.5"/><polygon points="4,12 15,5 15,19" fill="#2b5a8a"/></svg>
-        <span>北向命令</span>
+        <span>外部命令<br>（统一命令面路由至此）</span>
       </div>
     </div>
     <div class="box">
       <div class="bt">统一命令面（SL2）</div>
-      <div class="bl"><div>北向命令 · 装配 / 策略下发</div><div>路由至 DSH Agent ①</div></div>
+      <div class="bl"><div>外部命令 · 装配 / 策略下发</div><div>路由至 DSH Agent ①</div></div>
     </div>
 
-    <!-- ② ⇢ 本体与知识 MCP 服务 -->
+    <!-- ② ⇢ 本体与知识 MCP 服务 + 四库 -->
     <div class="box">
       <div class="bt">② 组织与主体</div>
       <div class="bl"><div>服务账号 · 凭据与令牌 · 装配 · 岗位预设 · 任务预设（两层）· 白名单 · 绑定表</div><div>组织成员与组织树 · 数字员工岗位目录 · 人类岗位目录（岗位记录与任职记录）</div><div>principal 与账号绑定记录 · 授权记录（代签 / 同意 / 任务 / 对外通信，自有）</div><div>组织语义经本体与知识 MCP 服务只读（右）；审批人解析由 FlowCore 经统一命令面查询，不经本体 MCP</div></div>
@@ -97,9 +108,23 @@
         <span>组织语义只读</span>
       </div>
     </div>
-    <div class="box">
-      <div class="bt">本体与知识 MCP 服务（SL4）</div>
-      <div class="bl"><div>组织语义 · 业务对象 · 规则</div><div>四库：知识库 · 记忆库 · 规则库 · 参数库</div><div>流程定义 / 实例状态只读接入（不作判断依据）</div><div>只读白名单 · 按主体上下文组织隔离（本组织 / 上级 / 本次实例授权 / 全局）；不另存副本</div></div>
+    <div class="neigh-stack">
+      <div class="box">
+        <div class="bt">本体与知识 MCP 服务（SL4）</div>
+        <div class="bl"><div>组织语义 · 业务对象 · 规则的只读查询</div><div>只读接入知识库 · 规则库 · 参数库及组织与身份、流程等权威库；不保存数据、不另存副本</div><div>流程定义 / 实例状态只读接入（不作判断依据）</div><div>按主体上下文组织隔离（本组织 / 上级 / 本次实例授权 / 全局）</div></div>
+      </div>
+      <div class="arrow-down-line dashed">
+        <svg width="24" height="30" viewBox="0 0 24 30"><line x1="12" y1="2" x2="12" y2="20" stroke="#7d9cbb" stroke-width="3"/><polygon points="12,29 4,19 20,19" fill="#7d9cbb"/></svg>
+        <span>只读接入（知识库 · 规则库 · 参数库）</span>
+      </div>
+      <div class="lib-head">四库（SL4，四个独立组件）</div>
+      <div class="lib-grid">
+        <div class="box"><div class="bt">知识库</div><div class="bl">组织级知识；按组织隔离可见</div></div>
+        <div class="box"><div class="bt">规则库</div><div class="bl">业务规则</div></div>
+        <div class="box"><div class="bt">参数库</div><div class="bl">业务参数与全局参数</div></div>
+        <div class="box"><div class="bt">记忆库</div><div class="bl">观察印象与工作习惯；经四库网关读写，不纳入本体</div></div>
+      </div>
+      <div class="lib-caption">四库数据存放在 SL5 PostgreSQL（写者：四库网关，在 AgentCore 平台编排）</div>
     </div>
 
     <!-- ③ ← FlowCore -->
@@ -142,7 +167,7 @@
     <!-- 平台编排 -->
     <div class="box">
       <div class="bt">平台编排 · platform-core</div>
-      <div class="bl"><div>会话归属（不持有账号）· 工具动作审批 · 审计记录产生 · 运行级任务与调度 · 事件唤醒（服务账号通用能力）· 管家健康判定与临时管家切换 · 四库网关 · 引擎桥</div><div>控制面 + 数据面；鉴权一律在服务端强制</div></div>
+      <div class="bl"><div>会话归属（不持有账号）· 工具动作审批 · 审计记录产生 · 运行级任务与调度 · 事件唤醒（服务账号通用能力）· 管家健康判定与临时管家切换 · 四库网关（四库读写入口）· 引擎桥</div><div>控制面 + 数据面；鉴权一律在服务端强制</div></div>
     </div>
     <div></div><div></div>
 
@@ -171,13 +196,13 @@
 
   </div>
 
-  <div style="margin-top:5px;">
+  <div style="margin-top:12px;">
     <div class="support">模块内支撑：配置版本化 · 提示词非安全边界 · 审计双通道 · 事件追踪号</div>
   </div>
 
-  <div class="sl5-head" style="margin-top:5px;">SL5 共享资源层（模块内支撑存储，全部归 SL5）</div>
-  <div class="sl5-grid" style="margin-top:5px;">
-    <div class="box"><div class="bt">PostgreSQL</div><div class="bl"><div>一个实例、按写者分库：组织与身份 · 流程 · 运行 · 治理 · 审计 · 密钥 · 四库组件 · 投影（投影库可不备份）</div></div></div>
+  <div class="sl5-head" style="margin-top:12px;">SL5 共享资源层（模块内支撑存储，全部归 SL5）</div>
+  <div class="sl5-grid" style="margin-top:10px;">
+    <div class="box"><div class="bt">PostgreSQL</div><div class="bl"><div>一个实例、按写者分库：组织与身份 · 流程 · 运行 · 治理 · 审计 · 密钥 · 四库（知识库 / 记忆库 / 规则库 / 参数库）· 投影（投影库可不备份）</div></div></div>
     <div class="box"><div class="bt">MongoDB</div><div class="bl"><div>会话门户认证 · 配置 · 索引（不并入 PG 实例）</div></div></div>
     <div class="box"><div class="bt">MinIO / Gitea</div><div class="bl"><div>归档 · 工作区 · profile</div></div></div>
     <div class="box"><div class="bt">NATS JetStream</div><div class="bl"><div>规范会话历史 · 唯一真相</div></div></div>
@@ -185,7 +210,7 @@
     <div class="box"><div class="bt">外部模型端点</div><div class="bl"><div>按部署配置调用（模型资源）</div></div></div>
   </div>
 
-  <div class="disc" style="margin-top:5px;">
+  <div class="disc" style="margin-top:12px;">
     <div class="dt">边界与写者纪律</div>
     <ul>
       <li>状态三写者：FlowCore 流程实例（唯一写）；③ 组织视图（投影）· AgentCore 会话（事件流重放）</li>
@@ -196,6 +221,7 @@
       <li>事件总线只传事实，不作命令入口</li>
       <li>本体与知识 MCP 服务归 SL4；外部业务系统在中台边界之外</li>
       <li>人类岗位目录权威在 ServiceCore ②，本体与知识 MCP 服务不另存副本；实例授权凭证由 FlowCore 签发，不并入授权记录</li>
+      <li>四库为四个独立组件：本体只读接入知识库 · 规则库 · 参数库；记忆库不纳入本体，由记忆层经四库网关读写</li>
     </ul>
   </div>
 
@@ -206,13 +232,13 @@
     </div>
     <div class="item">
       <svg width="46" height="26" viewBox="0 0 46 26"><line x1="2" y1="13" x2="34" y2="13" stroke="#7d9cbb" stroke-width="3.5" stroke-dasharray="8 7"/><polygon points="44,13 33,6 33,20" fill="#7d9cbb"/></svg>
-      虚线：只读 / 事件
+      虚线：只读接入 / 事件
     </div>
   </div>
 
   <div class="notes">
     <div>口径：运行时面＝DSH AgentCore；组织服务面＝DSH ServiceCore；合称＝DSH Agent；加外围组件＝编组智原生中台</div>
-    <div>ServiceCore 四层为内部设计草案；FlowCore / 本体与知识 MCP 服务 / 工具网关均在模块边界外，经契约交互</div>
+    <div>ServiceCore 四层为内部设计草案；FlowCore / 本体与知识 MCP 服务 / 四库 / 工具网关均在模块边界外，经契约交互</div>
     <div>硬约束：session-pod 一人一隔离；引擎不认识用户；引擎无状态；模型仅按部署配置访问外部端点</div>
   </div>
 
