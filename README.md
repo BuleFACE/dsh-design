@@ -20,7 +20,6 @@ DSH Agent（AgentCore 运行时面 + ServiceCore 组织服务面）及编组智�
 | `process/` | 流程规范与提示词 | [process/README.md](process/README.md)、`process/prompts/` |
 | `plan/` | 作战计划与盘点表 | [仓库整理作战计划](plan/仓库整理作战计划-v0.1.md)、[S0 盘点表](plan/S0-盘点表.md) |
 | `archive/` | 从代码仓移出的只读存档 | [archive/README.md](archive/README.md) |
-| `archive/` | 从代码仓移出的只读存档 | [archive/README.md](archive/README.md) |
 
 ## 仓库地图
 
