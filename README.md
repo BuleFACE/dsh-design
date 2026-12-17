@@ -18,7 +18,7 @@ DSH Agent（AgentCore 运行时面 + ServiceCore 组织服务面）及编组智�
 | `research/` | 勘测记录、研究与设计报告、代码事实复核 | [五仓勘测记录](research/五仓勘测记录.md)、[研究与设计报告-流程状态与挂起、principal映射与查询接口、本体组织隔离](research/研究与设计报告-流程状态与挂起、principal映射与查询接口、本体组织隔离.md) |
 | `reviews/` | 评审报告与评审底稿（时点证据，入仓后不改写） | [评审发现清单-一致性与合理性](reviews/评审发现清单-一致性与合理性.md) 等共 11 份 |
 | `process/` | 流程规范与提示词 | [process/README.md](process/README.md)、`process/prompts/` |
-| `plan/` | 作战计划与盘点表 | [仓库整理作战计划](plan/仓库整理作战计划-v0.1.md)、[S0 盘点表](plan/S0-盘点表.md) |
+| `plan/` | 作战计划与盘点表 | [仓库整理作战计划 v0.2](plan/仓库整理作战计划-v0.2.md)（含执行回填与待裁决项）、[S0 盘点表](plan/S0-盘点表.md)、`plan/仓库整理回执/`（S2–S4、S5–S8 报告，S9 分支清理清单） |
 | `archive/` | 从代码仓移出的只读存档 | [archive/README.md](archive/README.md) |
 
 ## 仓库地图
