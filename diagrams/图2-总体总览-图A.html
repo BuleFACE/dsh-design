@@ -5,49 +5,63 @@
 <title>图2 总体总览（图A）</title>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
-  body { width:3200px; height:2400px; background:#f2f7fc; font-family:"Hiragino Sans GB","STHeiti",sans-serif; color:#1f3f66; }
-  .page { width:3200px; height:2400px; padding:30px 56px 18px 56px; display:flex; flex-direction:column; }
-  h1 { text-align:center; font-size:54px; font-weight:700; color:#1f3f66; letter-spacing:2px; }
-  .subtitle { text-align:center; font-size:26px; color:#4a6b8c; margin-top:8px; }
+  body { width:3200px; height:3000px; background:#f2f7fc; font-family:"Hiragino Sans GB","STHeiti",sans-serif; color:#1f3f66; }
+  .page { width:3200px; height:3000px; padding:48px 56px 32px 56px; display:flex; flex-direction:column; }
+  h1 { text-align:center; font-size:62px; font-weight:700; color:#1f3f66; letter-spacing:2px; }
+  .subtitle { text-align:center; font-size:31px; color:#4a6b8c; margin-top:14px; }
   .subtitle .sep { color:#9db8cf; margin:0 16px; }
 
-  .band { display:flex; align-items:stretch; margin-top:12px; }
+  .band { display:flex; align-items:stretch; margin-top:24px; }
   .band-label { flex:0 0 230px; background:#d8e6f3; border:1px solid #b7d0e6; border-radius:10px;
-    display:flex; flex-direction:column; align-items:center; justify-content:center; padding:8px 10px; }
-  .band-label .t { font-size:30px; font-weight:700; }
-  .band-label .s { font-size:23px; color:#4a6b8c; margin-top:4px; text-align:center; }
-  .band-body { flex:1; display:flex; gap:18px; padding-left:18px; }
+    display:flex; flex-direction:column; align-items:center; justify-content:center; padding:14px 10px; }
+  .band-label .t { font-size:34px; font-weight:700; }
+  .band-label .s { font-size:26px; color:#4a6b8c; margin-top:6px; text-align:center; }
+  .band-body { flex:1; display:flex; gap:22px; padding-left:22px; }
 
-  .box { background:#ffffff; border:1.5px solid #8db4d6; border-radius:12px; padding:12px 18px; flex:1; }
-  .box .bt { font-size:30px; font-weight:700; text-align:center; }
-  .box .bsub { font-size:23px; color:#4a6b8c; text-align:center; margin-top:4px; }
-  .box .bl { font-size:24px; line-height:1.4; margin-top:8px; }
-  .box .bl div { margin:2px 0; }
+  .box { background:#ffffff; border:1.5px solid #8db4d6; border-radius:12px; padding:20px 24px; flex:1; }
+  .box .bt { font-size:34px; font-weight:700; text-align:center; }
+  .box .bsub { font-size:26px; color:#4a6b8c; text-align:center; margin-top:5px; }
+  .box .bl { font-size:27px; line-height:1.5; margin-top:12px; }
+  .box .bl div { margin:3px 0; }
 
-  .dsh { background:#eaf2fa; border:2px solid #5d8db8; border-radius:14px; padding:10px 14px; flex:1.25; display:flex; flex-direction:column; }
-  .dsh .dt { font-size:30px; font-weight:700; text-align:center; }
-  .dsh .dsub { font-size:23px; color:#4a6b8c; text-align:center; margin-top:4px; }
-  .dsh .sub { display:flex; gap:14px; margin-top:8px; flex:1; }
+  .dsh { background:#eaf2fa; border:2px solid #5d8db8; border-radius:14px; padding:16px 20px; flex:1.25; display:flex; flex-direction:column; }
+  .dsh .dt { font-size:34px; font-weight:700; text-align:center; }
+  .dsh .dsub { font-size:26px; color:#4a6b8c; text-align:center; margin-top:5px; }
+  .dsh .sub { display:flex; gap:16px; margin-top:12px; flex:1; }
   .dsh .sub .box { background:#ffffff; }
 
-  .support { margin-top:10px; background:#e6eef6; border:1px solid #b7d0e6; border-radius:10px;
-    text-align:center; font-size:24px; padding:10px 22px; color:#35587a; }
+  .support { margin-top:16px; background:#e6eef6; border:1px solid #b7d0e6; border-radius:10px;
+    text-align:center; font-size:28px; padding:14px 26px; color:#35587a; }
 
-  .ext { margin-top:10px; border:2px dashed #8db4d6; border-radius:12px; background:#f7fbff;
-    text-align:center; font-size:25px; padding:12px 24px; color:#35587a; }
+  .ext { margin-top:16px; border:2px dashed #8db4d6; border-radius:12px; background:#f7fbff;
+    text-align:center; font-size:28px; padding:16px 28px; color:#35587a; }
 
-  .govern { margin-top:10px; background:#eef3f8; border:1px solid #b7d0e6; border-radius:10px;
-    text-align:center; font-size:24px; padding:10px 22px; color:#35587a; }
+  .govern { margin-top:16px; background:#eef3f8; border:1px solid #b7d0e6; border-radius:10px;
+    text-align:center; font-size:27px; padding:14px 26px; color:#35587a; }
 
-  .legend { margin-top:10px; display:flex; align-items:center; gap:40px; font-size:24px; }
+  .legend { margin-top:18px; display:flex; align-items:center; gap:40px; font-size:27px; }
   .legend .item { display:flex; align-items:center; gap:12px; }
-  .notes { margin-top:8px; font-size:22px; color:#35587a; line-height:1.4; }
-  .notes div { margin:3px 0; }
+  .notes { margin-top:12px; font-size:26px; color:#35587a; line-height:1.5; }
+  .notes div { margin:4px 0; }
 
-  .arrow-row { display:flex; justify-content:center; align-items:center; gap:18px; margin-top:6px; }
+  .arrow-row { display:flex; justify-content:center; align-items:center; gap:22px; margin-top:10px; }
   .arrow-row.split { justify-content:space-around; }
   .arrow-row svg { display:block; }
-  .arrow-row .lab { font-size:23px; color:#4a6b8c; }
+  .arrow-row .lab { font-size:26px; color:#4a6b8c; }
+
+  .stack { display:flex; flex-direction:column; gap:16px; flex:1; }
+  .stack .box { flex:1; }
+
+  .arrow-right { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px;
+    font-size:25px; color:#35587a; flex:0 0 170px; text-align:center; line-height:1.3; }
+  .arrow-right svg { display:block; }
+  .arrow-right.dashed svg line { stroke:#7d9cbb; stroke-dasharray:9 8; }
+
+  .lib-grid { flex:2.3; display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .lib-grid .box { padding:14px 20px; }
+  .lib-grid .bt { font-size:30px; }
+  .lib-grid .bl { font-size:24px; margin-top:6px; line-height:1.4; }
+  .lib-caption { grid-column:1 / -1; font-size:23px; color:#35587a; text-align:center; line-height:1.35; align-self:end; }
 </style>
 </head>
 <body>
@@ -99,7 +113,7 @@
     <div class="band-body">
       <div class="box">
         <div class="bt">统一命令面</div>
-        <div class="bl"><div>中台北向唯一入口：命令 · 查询 · 装配与策略下发</div><div>只读查询八项：主体解析 · 组织树与管家 · 人类岗位在任人 · 流程定义 · 流程实例状态 · 我发起或参与的流程 · 待办任务 · 授权记录（不写状态，写查询审计）</div><div>路由至 DSH Agent · FlowCore · 服务治理控制面</div></div>
+        <div class="bl"><div>中台对外唯一入口：命令 · 查询 · 装配与策略下发</div><div>只读查询八项：主体解析 · 组织树与管家 · 人类岗位在任人 · 流程定义 · 流程实例状态 · 我发起或参与的流程 · 待办任务 · 授权记录（不写状态，写查询审计）</div><div>路由至 DSH Agent · FlowCore · 服务治理控制面</div></div>
       </div>
       <div class="box">
         <div class="bt">聊天网关</div>
@@ -162,17 +176,30 @@
   <div class="band">
     <div class="band-label"><div class="t">SL4</div><div class="s">能力与工具层</div></div>
     <div class="band-body">
-      <div class="box">
-        <div class="bt">插件与 MCP 工具网关</div>
-        <div class="bl"><div>注册 · 白名单 · 参数校验 · 动作审计</div></div>
+      <div class="stack">
+        <div class="box">
+          <div class="bt">插件与 MCP 工具网关</div>
+          <div class="bl"><div>注册 · 白名单 · 参数校验 · 动作审计</div></div>
+        </div>
+        <div class="box">
+          <div class="bt">领域能力插件</div>
+          <div class="bl"><div>通知 · 日程会议 · 审批 · 数据查询 · 文件</div></div>
+        </div>
       </div>
-      <div class="box">
-        <div class="bt">领域能力插件</div>
-        <div class="bl"><div>通知 · 日程会议 · 审批 · 数据查询 · 文件</div></div>
-      </div>
-      <div class="box">
+      <div class="box" style="flex:1.15;">
         <div class="bt">本体与知识 MCP 服务</div>
-        <div class="bl"><div>组织语义 · 业务对象 · 规则</div><div>四库：知识库 · 记忆库 · 规则库 · 参数库（四个组件）</div><div>流程定义 / 实例状态只读接入（不作判断依据）</div><div>只读白名单 · 按组织隔离；本体不保存数据</div></div>
+        <div class="bl"><div>组织语义 · 业务对象 · 规则的只读查询</div><div>只读接入四库与组织与身份、流程等权威库，不保存数据、不另存副本</div><div>流程定义 / 实例状态只读接入（不作判断依据）</div><div>只读白名单 · 按组织隔离</div></div>
+      </div>
+      <div class="arrow-right dashed">
+        <svg width="130" height="26" viewBox="0 0 130 26"><line x1="4" y1="13" x2="108" y2="13" stroke="#7d9cbb" stroke-width="3.5" stroke-dasharray="9 8"/><polygon points="128,13 108,5 108,21" fill="#7d9cbb"/></svg>
+        <span>只读接入<br>（知识库 · 规则库 · 参数库）</span>
+      </div>
+      <div class="lib-grid">
+        <div class="box"><div class="bt">知识库</div><div class="bl">组织级知识；按组织隔离可见</div></div>
+        <div class="box"><div class="bt">规则库</div><div class="bl">业务规则</div></div>
+        <div class="box"><div class="bt">参数库</div><div class="bl">业务参数与全局参数</div></div>
+        <div class="box"><div class="bt">记忆库</div><div class="bl">观察印象与工作习惯；经四库网关读写，不纳入本体</div></div>
+        <div class="lib-caption">四库为四个独立组件，经本体与知识 MCP 服务只读暴露；数据存放在 SL5 PostgreSQL（写者：四库网关）</div>
       </div>
     </div>
   </div>
@@ -211,7 +238,7 @@
     </div>
     <div class="item">
       <svg width="46" height="26" viewBox="0 0 46 26"><line x1="2" y1="13" x2="34" y2="13" stroke="#7d9cbb" stroke-width="3.5" stroke-dasharray="8 7"/><polygon points="44,13 33,6 33,20" fill="#7d9cbb"/></svg>
-      虚线：事件 / 通知
+      虚线：事件 / 通知 / 只读接入
     </div>
     <div class="item">状态三写者：FlowCore 流程实例（唯一写）· ServiceCore ③ 组织视图（投影）· AgentCore 会话（事件流可重放）</div>
   </div>
